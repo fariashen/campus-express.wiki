@@ -1,3 +1,3 @@
-|role       |feature                |
+|Serial number       |story               |
 |-----------|-----------------------|
-|student    |put request            |
+|1    |As a user, I want to be able to register an account and login to my account          |
