@@ -2,7 +2,8 @@
   campus-express  
 #Team   
   Team member  
-  沈佳奇 fariashen@gmail.com  
+  沈佳奇 fariashen@gmail.com
+  许乐栎 673056427@qq.com    
 #Short description of the app   
   every student is the transporter   
   one student A put the request that get a package and the information of the package,the other student B accept the request and take that package to A.   
