@@ -2,7 +2,7 @@
   campus-express  
 #Team   
   Team member  
-  沈佳奇 fariashen@gmail.com
+  沈佳奇 fariashen@gmail.com  
   许乐栎 673056427@qq.com    
 #Short description of the app   
   every student is the transporter   
