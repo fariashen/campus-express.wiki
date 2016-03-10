@@ -17,9 +17,9 @@ Began in the early users for college students, later period can be extended to w
 the student A who have a package waiting put the request of getting this package and the package information to the app then the other student B who is willing to take that package to A accept the request. after a while,B get the package and express to A
 
 7.	What are the major features of the app?
-(1)Users need to take delivery list and price 
-(2)User can receive orders and the sheet 
-(3)The user can add each other as a friend 
+(1)Users need to take delivery list and price <br/>
+(2)User can receive orders and the sheet <br/> 
+(3)The user can add each other as a friend <br/>
 
 8.	How is this app unique?
 (1)Let users don't have time for some more time to do other things 
