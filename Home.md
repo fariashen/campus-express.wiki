@@ -9,7 +9,7 @@
 #Idea Proposal   
 [Link](https://github.com/fariashen/campus-express/wiki/Idea-Proposal)   
 #Product Backlog  
-Link to the issues labelled by ‘Product Backlog’  
+[Link](https://github.com/fariashen/campus-express/wiki/Product-Backlog) to the issues labelled by ‘Product Backlog’  
 #Architecture & Design  
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present  
 #Content  
@@ -67,4 +67,3 @@ Links to all the architecture and design artifacts. Initial design and iteration
 *	Please do not use long urls. Use short urls  
 *	The organization of the wiki can be changed but all the components must be available  
 *	The size of the images on the wiki must be adapted  
-
