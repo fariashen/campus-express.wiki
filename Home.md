@@ -28,7 +28,7 @@ Links to all the architecture and design artifacts. Initial design and iteration
 
 #Scrums  
 *	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted  
-*	[Sprint backlog 1](https://github.com/fariashen/campus-express/sprint_backlog_1.txt)  
+*	Sprint backlog 1
 *	Spring 2  
 *	Sprint 3  
 *	…  
