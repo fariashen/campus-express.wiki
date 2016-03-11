@@ -2,7 +2,7 @@
 easyCourier 
 
 2.	What is the app you want to develop? (Description in less than 250 words)
-<br/>This time we want to develop a Customer to Customer(C2C) platform provide Courier for a business. We don't guys take delivery, but we provide such a platform, users can post needs to take the delivery list. At the same time, some family difficulties users can a commission in the above order. 
+<br/>This time we want to develop a Online To Offline(O2O) platform provide Courier for a business. We don't guys take delivery, but we provide such a platform, users can post needs to take the delivery list. At the same time, some family difficulties users can a commission in the above order. 
 
 3.	What is your 140-character pitch for this app?
 <br/>Reference on a topic 
