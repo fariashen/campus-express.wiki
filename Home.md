@@ -14,7 +14,8 @@
 [Idea Proposal](https://github.com/fariashen/campus-express/wiki/Idea-Proposal)  
 [UML](https://pan.baidu.com/s/1dEpC085)   
 #Product Backlog  
-[Product Backlog](https://github.com/fariashen/campus-express/wiki/Product-Backlog)   
+[Product Backlog](https://github.com/fariashen/campus-express/wiki/Product-Backlog)  
+[交叉验证](https://pan.baidu.com/s/1gdWB6tt)   
 #Architecture & Design  
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present  
 #Content  
