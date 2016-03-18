@@ -1,12 +1,15 @@
 |ID       |Story               |Priority|Statue|
 |-----------|----------------------|-----|---|
-|1    |As a user, I hope that this app has a look more beautiful and comfortable interface |4|Ongoing|
-|2    |As a user, I want to be able to register an account and login to my account |1|Ongoing|
-|3    |As a user, I hope I can modify your nickname and personal information |1|Planned|
-|4    |As a user, I hope when I don't have time to take delivery can find person to help on this platform |2|Planned|
-|5    |As a user, I hope I can help others take delivery on top and get paid |2|Planned|
-|6    |As a user, I hope I can see near need help on the app to take delivery of the order and price |2|Planned|
-|7    |As a user, I want to order after can see order details|1|Planned|
-|8    |As a user, I hope can be initiated when not receive express complaints |2|Planned|
-|9    |As a user, I hope I can be added to each other as friends |3|Planned|
-|10   |I hope I can to evaluate each other |4|Planned|
+|1    |作为一个用户，我希望可以使用手机号或用户名和密码注册一个账户 |1|Ongoing|
+|2    |作为一个用户，我希望注册的时候能够提醒我用户名是否重复 |1|Ongoing|
+|3    |作为一个用户，我希望可以使用用户名或者注册用的手机号合密码登录我的账户 |1|Planned|
+|4    |作为一个用户，我希望可以修改我的用户名，登录密码，手机号码，性别，地址等个人信息 |1|Planned|
+|5    |作为一个收件人，我希望可以在我没空的时候能在平台上发步快递需求 |2|Planned|
+|6    |作为一个收件人，我希望可以在我发布需求的时候指明时间限制 |2|Planned|
+|7    |作为一个快递员，我希望可以看到平台上的快递需求（地点，时间限制，报酬） |2|Planned|
+|8    |作为一个快递员，我希望能够在接单之后看到收件人姓名，手机号，地点等详细信息|1|Planned|
+|9    |作为一个快递员，我希望能够在完成订单之后得到相应的报酬|1|Planned|
+|10    |作为一个收件人，我希望可以在完成订单之后对快递员做出评价 |2|Planned|
+|11    |作为一个收件人，我希望可以在没有按时收到件的时候进行投诉 |2|Planned|
+|12    |作为一个用户，我希望可以添加其他用户为好友 |3|Planned|
+|12    |作为一个用户，我希望有一个信用系统，当用户被投诉过多时该用户无法再接单发单（初始值100，投诉一次扣10分，80分以下无法接单发单） |3|Planned|
