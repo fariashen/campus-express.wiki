@@ -1,7 +1,7 @@
 |ID       |Story               |Priority|Statue|
 |-----------|----------------------|-----|---|
-|1    |As a user, I hope that this app has a look more beautiful and comfortable interface |1|Ongoing|
-|2    |As a user, I want to be able to register an account and login to my account |1|Planned|
+|1    |As a user, I hope that this app has a look more beautiful and comfortable interface |4|Ongoing|
+|2    |As a user, I want to be able to register an account and login to my account |1|Ongoing|
 |3    |As a user, I hope I can modify your nickname and personal information |1|Planned|
 |4    |As a user, I hope when I don't have time to take delivery can find person to help on this platform |2|Planned|
 |5    |As a user, I hope I can help others take delivery on top and get paid |2|Planned|
