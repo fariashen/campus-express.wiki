@@ -13,7 +13,7 @@
 #Idea Proposal   
 [Idea Proposal](https://github.com/fariashen/campus-express/wiki/Idea-Proposal)   
 #Product Backlog  
-[Product Backlog](https://github.com/fariashen/campus-express/wiki/Product-Backlog) to the issues labelled by ‘Product Backlog’  
+[Product Backlog](https://github.com/fariashen/campus-express/wiki/Product-Backlog)   
 #Architecture & Design  
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present  
 #Content  
