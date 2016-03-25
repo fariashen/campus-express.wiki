@@ -2,10 +2,10 @@
   easyCourier  
 #Team   
   Team member  
-  沈佳奇 fariashen@gmail.com  
-  许乐栎 673056427@qq.com  
-  刘有为 1135146800@qq.com  
-  蔡伟城 cai_wc@outlook.com
+  沈佳奇 fariashen@gmail.com  (scrum master,developer)
+  许乐栎 673056427@qq.com     (developer)
+  刘有为 1135146800@qq.com    (developer)
+  蔡伟城 cai_wc@outlook.com   (product owner,developer)
       
 #Short description of the app   
   every student is the transporter   
