@@ -12,7 +12,7 @@
   one student A put the request that get a package and the information of the package,the other student B accept the request and take that package to A.   
 #Idea Proposal   
 [Idea Proposal](https://github.com/fariashen/campus-express/wiki/Idea-Proposal)  
-[UML](https://pan.baidu.com/s/1dEpC085)   
+[UML](https://pan.baidu.com/s/1dEpC085){:target="_blank"}   
 #Product Backlog  
 [Product Backlog](https://github.com/fariashen/campus-express/wiki/Product-Backlog)  
 [交叉验证](https://pan.baidu.com/s/1gdWB6tt)   
