@@ -2,17 +2,18 @@
 easyCourier 
 
 2.	What is the app you want to develop? (Description in less than 250 words)
-<br/>This time we want to develop a Online To Offline(O2O) platform provide Courier for a business. We don't guys take delivery, but we provide such a platform, users can post needs to take the delivery list. At the same time, some family difficulties users can a commission in the above order. 
+<br/>一个提供快递收发的平台，让用户可以将自己取件的请求提交到平台上，也可以通过该平台接受取快递的请求并获取一定的报酬。
+为有经济困难的用户提供一个解决的方案
 
 3.	What is your 140-character pitch for this app?
-<br/>Reference on a topic 
+<br/>参考第2点
 
 
 4.	What is/are the problem/s you want to solve?  
-solve the problem that I don’t want to get the package but the package is waiting for me
+解决用户遇到特殊情况无法收取快递的情况  
 
 5.	Who are the users you are targeting?  
-Began in the early users for college students, later period can be extended to white-collar workers and other online consumer groups 
+在最开始，该平台只对在校学生开放。在一段时间技术成熟后，扩展到白领阶层和其它的客户群。   
 
 6.	How will this app solve the tackled problem/s? Please provide a vision statement.  
 the student A who have a package waiting put the request of getting this package and the package information to the app then the other student B who is willing to take that package to A accept the request. after a while,B get the package and express to A
