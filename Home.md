@@ -8,34 +8,33 @@
   蔡伟城 cai_wc@outlook.com   (product owner,developer)
       
 #Short description of the app   
-  every student is the transporter   
-  one student A put the request that get a package and the information of the package,the other student B accept the request and take that package to A.   
+  每一个学生都是快递员   
+  学生A将取快递的请求和取该快递的信息提交，学生B接受这个请求并取得这个快递后，将这个交给学生A    
+   
 #Idea Proposal   
 [Idea Proposal](https://github.com/fariashen/campus-express/wiki/Idea-Proposal)  
-[UML](https://pan.baidu.com/s/1dEpC085){:target="_blank"}   
+[Use Case](https://pan.baidu.com/s/1dEpC085)  
 #Product Backlog  
 [Product Backlog](https://github.com/fariashen/campus-express/wiki/Product-Backlog)  
 [交叉验证](https://pan.baidu.com/s/1gdWB6tt)   
 #Architecture & Design  
 Links to all the architecture and design artifacts.   Initial design and iterations on the designs should be present  
-[Demo 1](http://pan.baidu.com/s/1i5OyjnZ)
+[Architecture 1](http://pan.baidu.com/s/1i5OyjnZ)
 #Content  
   Link to the content (questionnaire, pictures, links etc…)  
   This may be in GitHub issues and labelled as Content  
   We need to have access to all the content in one click!  
 #Sprint Planning  
-  Sprint 1  
-  Spring 2  
+*	[Sprint backlog 1](http://yun.baidu.com/share/link?shareid=4293479477&uk=2157346800)  
+*	[Sprint backlog 2](http://pan.baidu.com/s/1c4ZD62)  
   Sprint 3  
 
 #Scrums  
 *	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted  
-*	[Sprint backlog 1](http://yun.baidu.com/share/link?shareid=4293479477&uk=2157346800)
 *       [Scrumsmeeting_沈佳奇_1](https://pan.baidu.com/s/1qWR9wp2)
 *       [Scrumsmetting_许乐栎_1](https://pan.baidu.com/s/1i4qQlY9)
 *       [Scrumsmetting_蔡伟城_1](https://pan.baidu.com/s/1hrxDMyK)
-*       [Scrumsmetting_刘有为_1](https://pan.baidu.com/s/1hrsoq6g)
-*	[Sprint backlog 2](http://pan.baidu.com/s/1c4ZD62)  
+*       [Scrumsmetting_刘有为_1](https://pan.baidu.com/s/1hrsoq6g)  
 *	Sprint 3  
 *	…  
 
