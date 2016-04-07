@@ -13,7 +13,7 @@
    
 #Idea Proposal   
 [Idea Proposal](https://github.com/fariashen/campus-express/wiki/Idea-Proposal)  
-[Use Case](https://pan.baidu.com/s/1dEpC085)  
+[Use Case](http://pan.baidu.com/s/1pKPrYx9)  
 #Product Backlog  
 [Product Backlog](https://github.com/fariashen/campus-express/wiki/Product-Backlog)  
 [交叉验证](https://pan.baidu.com/s/1gdWB6tt)   
