@@ -19,7 +19,8 @@
 [交叉验证](https://pan.baidu.com/s/1gdWB6tt)   
 #Architecture & Design  
 Links to all the architecture and design artifacts.   Initial design and iterations on the designs should be present  
-[Architecture 1](http://pan.baidu.com/s/1eSfjx8A)
+[Architecture 1](http://pan.baidu.com/s/1eSfjx8A)  
+[Architecture 2](http://pan.baidu.com/s/1bPc5no)  
 #Content  
   Link to the content (questionnaire, pictures, links etc…)  
   This may be in GitHub issues and labelled as Content  
