@@ -16,22 +16,22 @@ easyCourier
 在最开始，该平台只对在校学生开放。在一段时间技术成熟后，扩展到白领阶层和其它的客户群。   
 
 6.	How will this app solve the tackled problem/s? Please provide a vision statement.  
-the student A who have a package waiting put the request of getting this package and the package information to the app then the other student B who is willing to take that package to A accept the request. after a while,B get the package and express to A
+学生A将取快递的请求和取该快递的信息提交，学生B接受这个请求并取得这个快递后，将这个快递交给学生A
 
 7.	What are the major features of the app?
 <br/>(1)Users need to take delivery list and price 
-<br/>(2)User can receive orders and the sheet 
-<br/>(3)The user can add each other as a friend 
+<br/>(2)用户可以接单 
+<br/>(3)用户之间可以添加好友 
 
 8.	How is this app unique?
-<br/>(1)Let users don't have time for some more time to do other things 
-<br/>(2)Let users have free time to earn a living expenses reduce the financial burden on families 
+<br/>(1)让用户没有时间对一些更多的时间来做其他的事情 
+<br/>(2)让用户有空闲时间赚取生活费减轻家庭经济负担 
 
 9.	What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time and on budget? Identify 4 to 6 risks that are relevant in your case.
-<br/>(1)Our team of four is zero basis for APP development 
-<br/>(2)For this kind of development mode and making use of all of us are for the first time 
-<br/>(3)User's integrity cannot be guaranteed, may lead to express missing 
-<br/>(4)It is difficult to confirm the identity of the user information 
+<br/>(1)我们的团队没有APP开发的经验 
+<br/>(2)我们的团队第一次接触这种开发模式 
+<br/>(3)不能保证用户的正直性，可能会导致快递丢失 
+<br/>(4)很难确认用户的身份信息 
 
 10.	What similar apps exist on the market? (at least 5 apps)
 <br/>(1)人人快递
