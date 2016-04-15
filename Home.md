@@ -42,35 +42,3 @@ Links to all the architecture and design artifacts.   Initial design and iterati
 *	Demo & Retrospectives 1  
   	…  
 
-#Code  
-*	Link to the code. Be sure that all team members contribute to the code.  
-
-#Testing  
-*	Link to bug reports organized by sprint  
-*	Sprint 1  
-*	Sprint 2  
-*	Sprint 2  
-*	…  
-*	Reports on testing  
-
-#Process description  
-*	Reflection on the process used during the project (to be done at the end of the semester)  
-
-#Communications  
-*	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…)    
-
-#Calendar    
-*	Link   
-
-#Tools   
-*	List of tools for the project organized by Project Management, Technical and Communications tools  
-*	List all the tools  
-
-#NB:   
-*	The organization of the wiki is important  
-*	The English is important  
-*	The form is important. It must be easy for the reader to go through all the material  
-*	Create pages if necessary to make the documentation easier to read  
-*	Please do not use long urls. Use short urls  
-*	The organization of the wiki can be changed but all the components must be available  
-*	The size of the images on the wiki must be adapted  
