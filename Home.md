@@ -36,8 +36,8 @@ Links to all the architecture and design artifacts.   Initial design and iterati
 *	…  
 
 #Demo & Retrospectives  
-*	Organized in inverse chronological order   
-*	[Demo 1](http://pan.baidu.com/s/1gf8mK3x) & [Retrospectives 1](http://pan.baidu.com/s/1pLekpB1)  
+*	Organized in inverse chronological order    
+*	[Demo 1](http://pan.baidu.com/s/1pLekpB1) & [Retrospectives 1](http://pan.baidu.com/s/1gf8mK3x)  
 *	<a href="http://pan.baidu.com/s/1o84BPSQ" target="_blank">Demo 2</a>& Retrospectives 2  
 *	Demo & Retrospectives 1  
   	…  
