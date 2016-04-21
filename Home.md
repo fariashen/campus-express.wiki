@@ -18,7 +18,6 @@
 [Product Backlog](https://github.com/fariashen/campus-express/wiki/Product-Backlog)  
 [交叉验证](https://pan.baidu.com/s/1gdWB6tt)   
 #Architecture & Design  
-Links to all the architecture and design artifacts.   Initial design and iterations on the designs should be present  
 [Architecture 1](http://pan.baidu.com/s/1eSfjx8A)  
 <a href="http://pan.baidu.com/s/1c1Veyyc" target="_blank">界面设计</a>          
 #Sprint Planning  
@@ -27,17 +26,22 @@ Links to all the architecture and design artifacts.   Initial design and iterati
   Sprint 3  
 
 #Scrums  
-*	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted  
-*       [Scrumsmeeting_沈佳奇_1](https://pan.baidu.com/s/1qWR9wp2)
-*       [Scrumsmetting_许乐栎_1](http://pan.baidu.com/s/1o83qkXW)
-*       [Scrumsmetting_蔡伟城_1](https://pan.baidu.com/s/1hrxDMyK)
+*       [Scrumsmeeting_沈佳奇_1](https://pan.baidu.com/s/1qWR9wp2)  
+*       [Scrumsmetting_许乐栎_1](http://pan.baidu.com/s/1o83qkXW)  
+*       [Scrumsmetting_蔡伟城_1](https://pan.baidu.com/s/1hrxDMyK)  
 *       [Scrumsmetting_刘有为_1](https://pan.baidu.com/s/1hrsoq6g)  
-*	[Scrumsmetting_许乐栎_2](http://pan.baidu.com/s/1o82Aq3S)
-*       [Scrumsmetting_许乐栎_3](http://pan.baidu.com/s/1kUSO6PL)
-*       [Scrumsmetting_许乐栎_4](http://pan.baidu.com/s/1ge3UlR9)
-*       [Scrumsmetting_许乐栎_5](http://pan.baidu.com/s/1boGnC55)
-*       [Scrumsmetting_许乐栎_6](http://pan.baidu.com/s/1c2NTwmk)
-*       [Scrumsmetting_许乐栎_7](http://pan.baidu.com/s/1gfe1Zcn)
+*       [Scrumsmeeting_沈佳奇_2](http://pan.baidu.com/s/1pKJmZTx)  
+*	[Scrumsmetting_许乐栎_2](http://pan.baidu.com/s/1o82Aq3S)  
+*       [Scrumsmeeting_沈佳奇_3](http://pan.baidu.com/s/1ge9tUy3)  
+*       [Scrumsmetting_许乐栎_3](http://pan.baidu.com/s/1kUSO6PL)  
+*       [Scrumsmeeting_沈佳奇_4](http://pan.baidu.com/s/1skHMZCh)  
+*       [Scrumsmetting_许乐栎_4](http://pan.baidu.com/s/1ge3UlR9)  
+*       [Scrumsmeeting_沈佳奇_5](http://pan.baidu.com/s/1dF4U5cl)  
+*       [Scrumsmetting_许乐栎_5](http://pan.baidu.com/s/1boGnC55)  
+*       [Scrumsmeeting_沈佳奇_6](http://pan.baidu.com/s/1boNFlnh)  
+*       [Scrumsmetting_许乐栎_6](http://pan.baidu.com/s/1c2NTwmk)  
+*       [Scrumsmeeting_沈佳奇_7](http://pan.baidu.com/s/1pLKjjLp)  
+*       [Scrumsmetting_许乐栎_7](http://pan.baidu.com/s/1gfe1Zcn)  
 *       Sprint 3  
 *	…  
 
