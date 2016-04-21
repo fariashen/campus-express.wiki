@@ -33,7 +33,7 @@ Links to all the architecture and design artifacts.   Initial design and iterati
 *       [Scrumsmetting_蔡伟城_1](https://pan.baidu.com/s/1hrxDMyK)
 *       [Scrumsmetting_刘有为_1](https://pan.baidu.com/s/1hrsoq6g)  
 *	[Scrumsmetting_许乐栎_2](http://pan.baidu.com/s/1o82Aq3S)
-*       [Scrumsmetting_许乐栎_3](http://pan.baidu.com/s/1miD3FwW)
+*       [Scrumsmetting_许乐栎_3](http://pan.baidu.com/s/1kUSO6PL)
 *       [Scrumsmetting_许乐栎_4](http://pan.baidu.com/s/1ge3UlR9)
 *       [Scrumsmetting_许乐栎_5](http://pan.baidu.com/s/1boGnC55)
 *       [Scrumsmetting_许乐栎_6](http://pan.baidu.com/s/1c2NTwmk)
