@@ -22,8 +22,9 @@
 <a href="http://pan.baidu.com/s/1c1Veyyc" target="_blank">界面设计</a>          
 #Sprint Planning  
 *	[Sprint backlog 1](http://yun.baidu.com/share/link?shareid=4293479477&uk=2157346800)  
-*	[Sprint backlog 2](http://pan.baidu.com/s/1o7QFVU6)  
-  Sprint 3  
+*	[Sprint backlog 2](http://pan.baidu.com/s/1jINbnbo)  
+*	[Sprint backlog 3](http://pan.baidu.com/s/1jHJxmBG)  
+
 
 #Scrums  
 *       [Scrumsmeeting_沈佳奇_1](https://pan.baidu.com/s/1qWR9wp2)  
@@ -67,8 +68,7 @@
 *       [Scrumsmetting_许乐栎_7](http://pan.baidu.com/s/1gfe1Zcn)  
 *       [Scrumsmetting_蔡伟城_7](http://pan.baidu.com/s/1miOtdm4)  
 *       [Scrumsmetting_刘有为_7](http://pan.baidu.com/s/1pKFPmZL) 
-*       Sprint 3  
-*	…  
+
 
 #Demo & Retrospectives  
 *	Organized in inverse chronological order    
