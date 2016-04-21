@@ -67,6 +67,6 @@
 *	Organized in inverse chronological order    
 *	[Demo 1](http://pan.baidu.com/s/1pLekpB1) & [Retrospectives 1](http://pan.baidu.com/s/1gf8mK3x)  
 *	<a href="http://pan.baidu.com/s/1o84BPSQ" target="_blank">Demo 2</a>& [Retrospectives 2](http://pan.baidu.com/s/1o81TZB0)   
-*	Demo & Retrospectives 1  
+*	<a href="http://pan.baidu.com/s/1hsErPT6" target="_blank">Demo 3</a> & Retrospectives 1  
   	…  
 
