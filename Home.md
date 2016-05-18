@@ -78,3 +78,4 @@
 *	<a href="http://pan.baidu.com/s/1hsErPT6" target="_blank">Demo 3</a> & Retrospectives 1  
   	…  
 
+#[用户手册](http://pan.baidu.com/s/1jHGGEKQ)
